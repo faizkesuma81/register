@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background:linear-gradient(rgb(189, 167, 189), rgb(247, 150, 207));
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.container-card{
+    background-color: beige;
+    padding: 30px;
+    padding-left: 75px;
+    padding-right: 75px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgb(80, 83,87);
+    width: auto;
+
+    input{
+    width: 225px;
+    display: block;
+    background-color: rgb(216, 203, 193);
+    margin-bottom: 10px;
+    border-radius: 15px;
+    padding:10px;
+    }
+
+    button{
+    width: 35%;
+    border-radius: 10px;
+    padding: 5px;
+    }
+
+    button:hover{
+    background-color: rgb(71, 48, 114);
+    }
+}

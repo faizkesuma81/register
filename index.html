@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet" href="faiz.css">     
+</head>
+<script>
+    function reset () {
+        document.getElementById(email).value=""
+    }
+</script>
+<body>
+    <div class="container-card">
+        <h1>Register</h1>
+        <input type="username" placeholder="Username" id="email">
+        <input type="alamat" placeholder="Address" id="address">
+        <input type="password" placeholder="Password" id="pass">
+        <input type="password" placeholder="ConfirmPass" id="pass">
+        <button type="submit" onclick="reset ()">Masuk</button>
+        <p>Have an account? <a href="#">Login</a></p>
+    </div>
+</body>
+</html>
